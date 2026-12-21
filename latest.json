@@ -5,15 +5,15 @@
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0pCbTdEcU9mVGN6Ky9PSUxNVTh3eHVDSUhub0Rtd3VpWHhYTFRCQWdvYi9ZMmd3bi8wWEZtUlFMNXJMeHl4UTJqRUUvQ2tuMklxTDVoRzJUQ09XbGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ2ODQwCWZpbGU6SG9zaGlubyBLYW5vbl8wLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIKN1FiRkFQeGlzSC9WV2RQSmcxYlQ4aEFrdVp0WEJlMzNvQitiQncyTld5YlM2dU9PNlZsRENXbmN3SXdFZ3RoZzJ5K1NOK09XTzlOemFYMGE3NWRnQnc9PQo=",
-      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/Hoshino Kanon_0.1.2_x64-setup.exe"
+      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.1.2-windows-x86_64-setup.bin"
     },
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0pHNDF2ck5qYVJKK3pLTGdHcEJQY2daMjdWSlNOMFF5aE9lNUxobG1lT0Qya1puMmNGdjZPODZjV2pmUUJvMGtTeHczd2R1V01nQUZQdkJZaXcvMWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ2MTIxCWZpbGU6SG9zaGlubyBLYW5vbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIKdWJqa0xjM0JpVFpXWTlybG9UNHpjOTlDREQ1THpQSzdlLy9mYlN0RFl6bWhQL056NitoVTRFK2VaQVRkUllzdjFLbWlLeGVtVWFQL3AwbnYzZ0dWQ0E9PQo=",
-      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/Hoshino Kanon.app.tar.gz"
+      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.1.2-darwin-aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0dHMmpEV1Z4dmk3RnFLK3hJUnMrWHpiK3REYjd2R1FOSWlkTGl2QWpiblorb1hGd2l5amhDSXhjY3FFM1Zidy9KZTc1cmRwTTBJNVhVRWwwam9iNEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ2NTM4CWZpbGU6SG9zaGlubyBLYW5vbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIKVlU5RlBxQm9CMXJXdWM4ZXJvbzVIWVFOQkpwVEVwYlRpS2srNXVqdUZkSXQxMDVSMDBNQlVBT01tR21QZVhKWU5GWGFOaERsYXFSS1IwWnIvaWpXRGc9PQo=",
-      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/Hoshino Kanon.app.tar.gz"
+      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.1.2-darwin-x86_64.app.tar.gz"
     }
   }
 }
