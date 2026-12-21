@@ -1,6 +1,19 @@
 {
-  "version": "0.1.0",
-  "notes": "星野花音初始版本——更新通道打通纪念喵",
-  "pub_date": "2026-12-21T00:00:00Z",
-  "platforms": {}
+  "version": "0.1.2",
+  "notes": "星野花音首次正式发布喵～\n\n## 首次发布包含\n- 本地网关常驻：AI 供应商统一入口，Claude Code / Codex / Gemini 一键接入\n- 智能路由：意图识别 + 难度分发，简单活给便宜模型，硬仗交给旗舰\n- 组内规则全家桶：自然语言意图、暂停规则、时间窗、客户端分流、推理档覆写\n- 隐私脱敏层：出站遮蔽密钥 / 邮箱 / 手机号，入站自动还原\n- 授权中心：Kimi / Codex 免终端 OAuth 登录\n- 修复：后台自检不再闪黑色控制台窗口\n- 图标：全尺寸高清重铸\n\n## 本版的隐藏使命\n这是自动更新通道的首次实弹演练——如果你看到这张卡，说明更新链路活了喵",
+  "pub_date": "2026-12-21T09:54:38Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0pCbTdEcU9mVGN6Ky9PSUxNVTh3eHVDSUhub0Rtd3VpWHhYTFRCQWdvYi9ZMmd3bi8wWEZtUlFMNXJMeHl4UTJqRUUvQ2tuMklxTDVoRzJUQ09XbGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ2ODQwCWZpbGU6SG9zaGlubyBLYW5vbl8wLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIKN1FiRkFQeGlzSC9WV2RQSmcxYlQ4aEFrdVp0WEJlMzNvQitiQncyTld5YlM2dU9PNlZsRENXbmN3SXdFZ3RoZzJ5K1NOK09XTzlOemFYMGE3NWRnQnc9PQo=",
+      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/Hoshino Kanon_0.1.2_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0pHNDF2ck5qYVJKK3pLTGdHcEJQY2daMjdWSlNOMFF5aE9lNUxobG1lT0Qya1puMmNGdjZPODZjV2pmUUJvMGtTeHczd2R1V01nQUZQdkJZaXcvMWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ2MTIxCWZpbGU6SG9zaGlubyBLYW5vbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIKdWJqa0xjM0JpVFpXWTlybG9UNHpjOTlDREQ1THpQSzdlLy9mYlN0RFl6bWhQL056NitoVTRFK2VaQVRkUllzdjFLbWlLeGVtVWFQL3AwbnYzZ0dWQ0E9PQo=",
+      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/Hoshino Kanon.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0dHMmpEV1Z4dmk3RnFLK3hJUnMrWHpiK3REYjd2R1FOSWlkTGl2QWpiblorb1hGd2l5amhDSXhjY3FFM1Zidy9KZTc1cmRwTTBJNVhVRWwwam9iNEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ2NTM4CWZpbGU6SG9zaGlubyBLYW5vbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIKVlU5RlBxQm9CMXJXdWM4ZXJvbzVIWVFOQkpwVEVwYlRpS2srNXVqdUZkSXQxMDVSMDBNQlVBT01tR21QZVhKWU5GWGFOaERsYXFSS1IwWnIvaWpXRGc9PQo=",
+      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/Hoshino Kanon.app.tar.gz"
+    }
+  }
 }
