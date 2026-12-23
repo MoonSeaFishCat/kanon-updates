@@ -1,19 +1,19 @@
 {
-  "version": "0.1.2",
-  "notes": "星野花音首次正式发布喵～\n\n## 首次发布包含\n- 本地网关常驻：AI 供应商统一入口，Claude Code / Codex / Gemini 一键接入\n- 智能路由：意图识别 + 难度分发，简单活给便宜模型，硬仗交给旗舰\n- 组内规则全家桶：自然语言意图、暂停规则、时间窗、客户端分流、推理档覆写\n- 隐私脱敏层：出站遮蔽密钥 / 邮箱 / 手机号，入站自动还原\n- 授权中心：Kimi / Codex 免终端 OAuth 登录\n- 修复：后台自检不再闪黑色控制台窗口\n- 图标：全尺寸高清重铸\n\n## 本版的隐藏使命\n这是自动更新通道的首次实弹演练——如果你看到这张卡，说明更新链路活了喵",
-  "pub_date": "2026-12-21T09:54:38Z",
+  "version": "0.1.3",
+  "notes": "## 安全加固\n- 供应商密钥迁入系统凭据库（Windows 凭据管理器/macOS 钥匙串），本地数据库不再存明文\n- 专属终端密钥改为临时批处理注入，用后自动销毁，不再暴露在命令行\n- 分享链接不再携带密钥\n\n## 新特性\n- 定价规则一键同步 models.dev（覆盖万级模型条目），可搜索价格表，告别 JSON 手编\n- 兼容 ccswitch:// 分享链接：直接导入 CC Switch 用户的卡片，也可导出兼容链接\n- 可接管 ccswitch:// 协议一键导入，单实例接力不双开\n- 深链导入确认卡：链接渲染成核对卡片，密钥状态/官网/端点一目了然\n- 用量查询随链接自动配置：导入中转站卡片后余额开箱可查\n- 订阅插件页新增开发文档与 SDK 一键导出（文档+类型定义+模板插件）\n\n## 品质\n- 网关模块千行拆分，编译警告清零\n- 修复深链弹窗闪现、Codex 卡协议错配、余额字段识别等多个缺陷\n",
+  "pub_date": "2026-12-23T06:29:24Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0pCbTdEcU9mVGN6Ky9PSUxNVTh3eHVDSUhub0Rtd3VpWHhYTFRCQWdvYi9ZMmd3bi8wWEZtUlFMNXJMeHl4UTJqRUUvQ2tuMklxTDVoRzJUQ09XbGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ2ODQwCWZpbGU6SG9zaGlubyBLYW5vbl8wLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIKN1FiRkFQeGlzSC9WV2RQSmcxYlQ4aEFrdVp0WEJlMzNvQitiQncyTld5YlM2dU9PNlZsRENXbmN3SXdFZ3RoZzJ5K1NOK09XTzlOemFYMGE3NWRnQnc9PQo=",
-      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.1.2-windows-x86_64-setup.bin"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0xOTy9CSGtBaWo2SjdYMVRaNG45WFc1d3NaZlY0cCsvRVlpZjNzZ2grcnF2ZmtUMUxNSXg1OVR4ZU1sbWFTaWo0YTdBUlU4QkUzeTZFY2VzUmVoc0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA2NzQ0CWZpbGU6SG9zaGlubyBLYW5vbl8wLjEuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjMKYkpwWHBvQ2pXWU1ObHVIT3g0Wm1paDhtWmxqclRaby9PUTdLVExuOHlSS1ExdURTSzhYMk9GbGhxOTIyRFB0ZTd2S0hNTitORlUvN0crMHMya09RQ0E9PQo=",
+      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.1.3-windows-x86_64-setup.bin"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0pHNDF2ck5qYVJKK3pLTGdHcEJQY2daMjdWSlNOMFF5aE9lNUxobG1lT0Qya1puMmNGdjZPODZjV2pmUUJvMGtTeHczd2R1V01nQUZQdkJZaXcvMWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ2MTIxCWZpbGU6SG9zaGlubyBLYW5vbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIKdWJqa0xjM0JpVFpXWTlybG9UNHpjOTlDREQ1THpQSzdlLy9mYlN0RFl6bWhQL056NitoVTRFK2VaQVRkUllzdjFLbWlLeGVtVWFQL3AwbnYzZ0dWQ0E9PQo=",
-      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.1.2-darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0ZRRnpBRy9GZWtoQitHWTR3OHJPaFVNT21DWnBNTWpwalN6QXNLQjNka3NqSFhiM1hwRUhobSttOVZVRG5XWk43d0huajFydVJlOVAzS1BlV0ovdmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA2MDc4CWZpbGU6SG9zaGlubyBLYW5vbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjMKb2JRc1V2eEczMXUyZHRUamEyTEk5NFk4OHZzVEhNeVVHZG9UQnpUL29KVzFzUHdiTU1SRFJURXdKVHc1R0JGM3paSzQ1N25BbXNhM2lMWG5qZEtJQnc9PQo=",
+      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.1.3-darwin-aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0dHMmpEV1Z4dmk3RnFLK3hJUnMrWHpiK3REYjd2R1FOSWlkTGl2QWpiblorb1hGd2l5amhDSXhjY3FFM1Zidy9KZTc1cmRwTTBJNVhVRWwwam9iNEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ2NTM4CWZpbGU6SG9zaGlubyBLYW5vbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIKVlU5RlBxQm9CMXJXdWM4ZXJvbzVIWVFOQkpwVEVwYlRpS2srNXVqdUZkSXQxMDVSMDBNQlVBT01tR21QZVhKWU5GWGFOaERsYXFSS1IwWnIvaWpXRGc9PQo=",
-      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.1.2-darwin-x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0l3MnNFcUlJRGtYRzF2Tkk0UjZhMjNXTnBlcVV0dU9KRGNmRm5jRVpkekhQSHFCSndCelROQTFWQTQvVUM4NzFNSmMxL3JOTWtsQ3JIQ3hSL2pVaVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA3MzIyCWZpbGU6SG9zaGlubyBLYW5vbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjMKa0ZwaFdtWFk4dk5KSWhxU2dtNWR3YWJzbU90UVNKVGU4am1WY0JkbzVHejhsRzl4NXAzSXpvQk9iTVZhbWtnTEZOVzdlU29VelRDRWhya3IzTVFhQ0E9PQo=",
+      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.1.3-darwin-x86_64.app.tar.gz"
     }
   }
 }
