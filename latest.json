@@ -1,19 +1,19 @@
 {
-  "version": "0.1.3",
-  "notes": "## 安全加固\n- 供应商密钥迁入系统凭据库（Windows 凭据管理器/macOS 钥匙串），本地数据库不再存明文\n- 专属终端密钥改为临时批处理注入，用后自动销毁，不再暴露在命令行\n- 分享链接不再携带密钥\n\n## 新特性\n- 定价规则一键同步 models.dev（覆盖万级模型条目），可搜索价格表，告别 JSON 手编\n- 兼容 ccswitch:// 分享链接：直接导入 CC Switch 用户的卡片，也可导出兼容链接\n- 可接管 ccswitch:// 协议一键导入，单实例接力不双开\n- 深链导入确认卡：链接渲染成核对卡片，密钥状态/官网/端点一目了然\n- 用量查询随链接自动配置：导入中转站卡片后余额开箱可查\n- 订阅插件页新增开发文档与 SDK 一键导出（文档+类型定义+模板插件）\n\n## 品质\n- 网关模块千行拆分，编译警告清零\n- 修复深链弹窗闪现、Codex 卡协议错配、余额字段识别等多个缺陷\n",
-  "pub_date": "2026-12-23T06:29:24Z",
+  "version": "0.2.0",
+  "notes": "## 星野花音 0.2.0 ——远程控制时代\n\n**远程控制模块满谱落地**：独立端口+令牌认证+确认矩阵+审计流水，47 件远程兵器\n\n- 🗂️ 文件/命令/进程/系统信息/剪贴板全遥控\n- 🖱️ GUI 自动化：截屏看屏、语义点控件、坐标兜底，元素标注截图视觉语义一键对齐\n- 🌐 浏览器 DOM 通道：直连网页内部点按钮填表单——UIA 看不见的地方它看得见\n- 💻 持久 shell 会话：cd/环境变量跨命令传承，中文输出不乱码\n- 📦 大件投送：本地文件分块复制到远程机，sha256 数学校验完整性\n- 🔒 花音门禁：进软件要密码（Windows 凭据管理器），最小化即重锁\n- 🌉 五路通道：局域网/公网/Tailscale/Cloudflare/frp 随心挑\n\n真机实证：远程搜「何者」三发直球落地、5MB 投送哈希对账清白、会话传承分毫不差",
+  "pub_date": "2026-12-26T03:09:50Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0xOTy9CSGtBaWo2SjdYMVRaNG45WFc1d3NaZlY0cCsvRVlpZjNzZ2grcnF2ZmtUMUxNSXg1OVR4ZU1sbWFTaWo0YTdBUlU4QkUzeTZFY2VzUmVoc0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA2NzQ0CWZpbGU6SG9zaGlubyBLYW5vbl8wLjEuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjMKYkpwWHBvQ2pXWU1ObHVIT3g0Wm1paDhtWmxqclRaby9PUTdLVExuOHlSS1ExdURTSzhYMk9GbGhxOTIyRFB0ZTd2S0hNTitORlUvN0crMHMya09RQ0E9PQo=",
-      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.1.3-windows-x86_64-setup.bin"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0RCYVZ6aUIyNzZ1QVRRRVFBV1hMNWF3d2E1VmFzT3FYRVN0eXBTdElNN0duR1p6RUpqc3oyY0k4Ny9aSjVZVmQybTdBR3R0M0pKMHZ4bFZ0VzAxM0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU0NDI0CWZpbGU6SG9zaGlubyBLYW5vbl8wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKZG03cHBwY3hobHVjM0NaNVE0YjZHVngraDR3YWZDRFk1ZkVpR3ExUmZCRjhXNjBSSkVBc1EyS3N4YzFIVXJmS05jUWZRM0l4S3JWREJvRTgxenhGQ1E9PQo=",
+      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.2.0-windows-x86_64-setup.bin"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0ZRRnpBRy9GZWtoQitHWTR3OHJPaFVNT21DWnBNTWpwalN6QXNLQjNka3NqSFhiM1hwRUhobSttOVZVRG5XWk43d0huajFydVJlOVAzS1BlV0ovdmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA2MDc4CWZpbGU6SG9zaGlubyBLYW5vbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjMKb2JRc1V2eEczMXUyZHRUamEyTEk5NFk4OHZzVEhNeVVHZG9UQnpUL29KVzFzUHdiTU1SRFJURXdKVHc1R0JGM3paSzQ1N25BbXNhM2lMWG5qZEtJQnc9PQo=",
-      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.1.3-darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0ZkMWlyM0dvdm1TRm5jZllDTFNWSTczQjVyVnZ5ZlM0aWpJMUlTOVgyM2VhSjREWktBd213ZjlGZWZqWUFjN2IrZFBrcTNuQnFtK3NaM0hXNm9oSmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjUzODY4CWZpbGU6SG9zaGlubyBLYW5vbi5hcHAudGFyLmd6CXZlcnNpb246MC4yLjAKWlJVeFFZM0t4TUlYQ2tVS0d0TWx4Y1NId3NCdmV3WU5NN29CRkZLdUs3cWM3aVF6YWJFTWVIaFpaMkJ2TEpMaGtrRExmd0RGNkZyc08yeTZ1eGUzRHc9PQo=",
+      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.2.0-darwin-aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0l3MnNFcUlJRGtYRzF2Tkk0UjZhMjNXTnBlcVV0dU9KRGNmRm5jRVpkekhQSHFCSndCelROQTFWQTQvVUM4NzFNSmMxL3JOTWtsQ3JIQ3hSL2pVaVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA3MzIyCWZpbGU6SG9zaGlubyBLYW5vbi5hcHAudGFyLmd6CXZlcnNpb246MC4xLjMKa0ZwaFdtWFk4dk5KSWhxU2dtNWR3YWJzbU90UVNKVGU4am1WY0JkbzVHejhsRzl4NXAzSXpvQk9iTVZhbWtnTEZOVzdlU29VelRDRWhya3IzTVFhQ0E9PQo=",
-      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.1.3-darwin-x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0htNjlvZjFON2pQSGNiekRuanVOZ203dlYxVWtBMExjMW1XdDV1bDNORURiQytvaFNXaUtDK3orTXZwZUNQdkhuTmpQRWU3elVjbWVIa2VPUEk5V2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU0NTQxCWZpbGU6SG9zaGlubyBLYW5vbi5hcHAudGFyLmd6CXZlcnNpb246MC4yLjAKSVNMcHMxNnd6K2NJY1dyTHFSTGtwZzY3Q3VzMTEyRmNDcFlzMXM4bGg2M2IrUTVTK3NudzZZU2FlUnVZbW5HSUNoazlUYzdZeWMwc1BNV1ZmQi8zQUE9PQo=",
+      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.2.0-darwin-x86_64.app.tar.gz"
     }
   }
 }
