@@ -1,15 +1,15 @@
 {
-  "version": "0.2.0",
-  "notes": "## 星野花音 0.2.0 ——远程控制时代\n\n**远程控制模块满谱落地**：独立端口+令牌认证+确认矩阵+审计流水，47 件远程兵器\n\n- 🗂️ 文件/命令/进程/系统信息/剪贴板全遥控\n- 🖱️ GUI 自动化：截屏看屏、语义点控件、坐标兜底，元素标注截图视觉语义一键对齐\n- 🌐 浏览器 DOM 通道：直连网页内部点按钮填表单——UIA 看不见的地方它看得见\n- 💻 持久 shell 会话：cd/环境变量跨命令传承，中文输出不乱码\n- 📦 大件投送：本地文件分块复制到远程机，sha256 数学校验完整性\n- 🔒 花音门禁：进软件要密码（Windows 凭据管理器），最小化即重锁\n- 🌉 五路通道：局域网/公网/Tailscale/Cloudflare/frp 随心挑\n\n真机实证：远程搜「何者」三发直球落地、5MB 投送哈希对账清白、会话传承分毫不差",
-  "pub_date": "2026-12-26T03:09:50Z",
+  "version": "0.3.0",
+  "notes": "## 🔮 星图引擎（本版主炮）\n\n- 项目级代码语义检索：BM25 词法 + 云端/本地向量双通道召回，SSE 流式返回\n- ACE 平替兼容：acemcp 客户端可直接接入本地索引服务\n- 军令状目标锚：AI 开工立状、超长会话自动注入目标与约束、支持同项目多会话私状分户\n- 家规堂：出厂家规自动接种，红线操作巡逻缉拿；骨气守则防「施压反转」\n- 模型引擎配置：云端（百炼/SiliconFlow）与本地部署（Ollama/LM Studio）双轨并行，本地通道自动解除节流\n- 使用流水台账：检索/索引/摘要/军令状全要素记账，支持通道与项目筛选\n\n## 🛡️ 安全中心独立出关\n\n- 一级导航独立模块：守护总览/事件流水/内置规则矩阵/自定义正则规则四页分立\n- 网关防护受保名单与防御强度可视化配置\n\n## 🎮 远程控制焕新\n\n- 总控台/设备令牌/确认矩阵/审计流水全模块重构，接入通道配置卡片化\n- 未开通状态展示四重安全防线引导面板\n\n## ⚡ 网关中心重构\n\n- 拆分八大标签页：驾驶舱/实时流水/智能路由/模型映射/访问令牌/请求钩子/翻译/上下文\n- 实时流水独立成页，驾驶舱回归精简总控\n\n## ⚙️ 性能与修复\n\n- 用量审计：搜索改前端内存过滤，消灭输入卡顿；组件渲染隔离\n- 修复安全中心滚动失效、宽屏统计卡掉队布局\n- 修复测试并行串户（last_active 未初始化的老赖户误清）",
+  "pub_date": "2026-12-28T06:50:52Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0RCYVZ6aUIyNzZ1QVRRRVFBV1hMNWF3d2E1VmFzT3FYRVN0eXBTdElNN0duR1p6RUpqc3oyY0k4Ny9aSjVZVmQybTdBR3R0M0pKMHZ4bFZ0VzAxM0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU0NDI0CWZpbGU6SG9zaGlubyBLYW5vbl8wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKZG03cHBwY3hobHVjM0NaNVE0YjZHVngraDR3YWZDRFk1ZkVpR3ExUmZCRjhXNjBSSkVBc1EyS3N4YzFIVXJmS05jUWZRM0l4S3JWREJvRTgxenhGQ1E9PQo=",
-      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.2.0-windows-x86_64-setup.bin"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS05PRWtYRGI4eEE1WS9nMGpxWHlCQUJPdy80UEF5S0E2WVYzOFNRRUU3MjRpRWRsb3hQNW93ekViK0FZREMyOUFaSWRReGpyRDhlMVc2Uko4SmlzRUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQwNjI1CWZpbGU6SG9zaGlubyBLYW5vbl8wLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjAKdm00cnZSaWYvVnROWWpia1lIdXdCanJ5QTM2QXQ2WUdSTkkxUHpKb3JjMmdJbTVub1FQZ0ZkT01YSkJPNWJ5WCtSazRXOWlON2dCWGNINEdyL1pCQ0E9PQo=",
+      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.3.0-windows-x86_64-setup.bin"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0ZkMWlyM0dvdm1TRm5jZllDTFNWSTczQjVyVnZ5ZlM0aWpJMUlTOVgyM2VhSjREWktBd213ZjlGZWZqWUFjN2IrZFBrcTNuQnFtK3NaM0hXNm9oSmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjUzODY4CWZpbGU6SG9zaGlubyBLYW5vbi5hcHAudGFyLmd6CXZlcnNpb246MC4yLjAKWlJVeFFZM0t4TUlYQ2tVS0d0TWx4Y1NId3NCdmV3WU5NN29CRkZLdUs3cWM3aVF6YWJFTWVIaFpaMkJ2TEpMaGtrRExmd0RGNkZyc08yeTZ1eGUzRHc9PQo=",
-      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.2.0-darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0RuckZzZDRGNjZLQ1JHTW9sU0s4dFFyeFY2Tjl2NkQ3VGl0WnNrdTNuN21XTFhiV09lV25MZ2luRXZ4UTFvMktEWnJGd0hrV0phOU5sR3dGOGZYSkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM5NTA2CWZpbGU6SG9zaGlubyBLYW5vbi5hcHAudGFyLmd6CXZlcnNpb246MC4zLjAKcjhFZ2RVci82UGdXcUFFc2o3VGhwTXRRTWlmcWZDYWZPdG9xYW9Od2VoTWhPSHl0UlYwZGNjczJoWFdsNlNzRHQrb294enJoNGtWM3FSR2tQcEdzQ0E9PQo=",
+      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.3.0-darwin-aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0htNjlvZjFON2pQSGNiekRuanVOZ203dlYxVWtBMExjMW1XdDV1bDNORURiQytvaFNXaUtDK3orTXZwZUNQdkhuTmpQRWU3elVjbWVIa2VPUEk5V2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU0NTQxCWZpbGU6SG9zaGlubyBLYW5vbi5hcHAudGFyLmd6CXZlcnNpb246MC4yLjAKSVNMcHMxNnd6K2NJY1dyTHFSTGtwZzY3Q3VzMTEyRmNDcFlzMXM4bGg2M2IrUTVTK3NudzZZU2FlUnVZbW5HSUNoazlUYzdZeWMwc1BNV1ZmQi8zQUE9PQo=",
