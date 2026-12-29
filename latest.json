@@ -1,19 +1,15 @@
 {
-  "version": "0.3.0",
-  "notes": "## 🔮 星图引擎（本版主炮）\n\n- 项目级代码语义检索：BM25 词法 + 云端/本地向量双通道召回，SSE 流式返回\n- ACE 平替兼容：acemcp 客户端可直接接入本地索引服务\n- 军令状目标锚：AI 开工立状、超长会话自动注入目标与约束、支持同项目多会话私状分户\n- 家规堂：出厂家规自动接种，红线操作巡逻缉拿；骨气守则防「施压反转」\n- 模型引擎配置：云端（百炼/SiliconFlow）与本地部署（Ollama/LM Studio）双轨并行，本地通道自动解除节流\n- 使用流水台账：检索/索引/摘要/军令状全要素记账，支持通道与项目筛选\n\n## 🛡️ 安全中心独立出关\n\n- 一级导航独立模块：守护总览/事件流水/内置规则矩阵/自定义正则规则四页分立\n- 网关防护受保名单与防御强度可视化配置\n\n## 🎮 远程控制焕新\n\n- 总控台/设备令牌/确认矩阵/审计流水全模块重构，接入通道配置卡片化\n- 未开通状态展示四重安全防线引导面板\n\n## ⚡ 网关中心重构\n\n- 拆分八大标签页：驾驶舱/实时流水/智能路由/模型映射/访问令牌/请求钩子/翻译/上下文\n- 实时流水独立成页，驾驶舱回归精简总控\n\n## ⚙️ 性能与修复\n\n- 用量审计：搜索改前端内存过滤，消灭输入卡顿；组件渲染隔离\n- 修复安全中心滚动失效、宽屏统计卡掉队布局\n- 修复测试并行串户（last_active 未初始化的老赖户误清）",
-  "pub_date": "2026-12-28T06:50:52Z",
+  "version": "0.4.0",
+  "notes": "## 🎀 v0.4.0 · 桌宠宇宙与控制台焕新\n\n### 🐾 桌面宠物（全新体系）\n- 桌宠进化为全屏空气层：满屏撒欢、拎起抛掷、摸头互动\n- 右键菜单上线：换装/尺寸/安静/穿透/隐藏/设置一键直达，浅色深色双主题\n- 七位高清形象入籍：Claude 大小姐、Grok 娘、GLM 娘、千问娘、Codex 娘、DeepSeek 娘、Gemini 娘\n- 无损画质精灵动画，任务栏不再显示桌宠窗口\n\n### ✨ 控制台全面焕新\n- 星图使用流水：数据看板+多维筛选+详情弹窗，键盘左右键连续查账\n- 星图接入管理：服务状态横幅、客户端一键装配矩阵、令牌安全管理\n- 网关实时流水：请求指标看板、工具/状态筛选、Token 分项详情弹窗\n- 网关驾驶舱：核心指标与线路异常告警首屏可见\n- 设置中心：开机自启、深链协议、门禁卡片视觉统一",
+  "pub_date": "2026-12-29T07:28:18Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS05PRWtYRGI4eEE1WS9nMGpxWHlCQUJPdy80UEF5S0E2WVYzOFNRRUU3MjRpRWRsb3hQNW93ekViK0FZREMyOUFaSWRReGpyRDhlMVc2Uko4SmlzRUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQwNjI1CWZpbGU6SG9zaGlubyBLYW5vbl8wLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjAKdm00cnZSaWYvVnROWWpia1lIdXdCanJ5QTM2QXQ2WUdSTkkxUHpKb3JjMmdJbTVub1FQZ0ZkT01YSkJPNWJ5WCtSazRXOWlON2dCWGNINEdyL1pCQ0E9PQo=",
-      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.3.0-windows-x86_64-setup.bin"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0ptRVFTRVZxRDVKS2IvTHBtSzZrWDFhNTFwaTRkY1EzQ0lMa1FRd0tZYXpIWnJ1MkM3dzM4enlBOFU0WHFYMVJheTJJTUJRQU41VkVucVNpTmI5dnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI5MjcyCWZpbGU6SG9zaGlubyBLYW5vbl8wLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjAKRWhpY0tqQzFoZDhWK0Y2bmhzbW9aMHVVN3pESFFSc0YrK2VablJzS0IxblB2MlZGbTNpTXUxcHRRWTlmV2R3ampmVjFYRnV6Q0tzb1Y3L1BMVk51Qmc9PQo=",
+      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.4.0-windows-x86_64-setup.bin"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0RuckZzZDRGNjZLQ1JHTW9sU0s4dFFyeFY2Tjl2NkQ3VGl0WnNrdTNuN21XTFhiV09lV25MZ2luRXZ4UTFvMktEWnJGd0hrV0phOU5sR3dGOGZYSkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM5NTA2CWZpbGU6SG9zaGlubyBLYW5vbi5hcHAudGFyLmd6CXZlcnNpb246MC4zLjAKcjhFZ2RVci82UGdXcUFFc2o3VGhwTXRRTWlmcWZDYWZPdG9xYW9Od2VoTWhPSHl0UlYwZGNjczJoWFdsNlNzRHQrb294enJoNGtWM3FSR2tQcEdzQ0E9PQo=",
-      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.3.0-darwin-aarch64.app.tar.gz"
-    },
-    "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0htNjlvZjFON2pQSGNiekRuanVOZ203dlYxVWtBMExjMW1XdDV1bDNORURiQytvaFNXaUtDK3orTXZwZUNQdkhuTmpQRWU3elVjbWVIa2VPUEk5V2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU0NTQxCWZpbGU6SG9zaGlubyBLYW5vbi5hcHAudGFyLmd6CXZlcnNpb246MC4yLjAKSVNMcHMxNnd6K2NJY1dyTHFSTGtwZzY3Q3VzMTEyRmNDcFlzMXM4bGg2M2IrUTVTK3NudzZZU2FlUnVZbW5HSUNoazlUYzdZeWMwc1BNV1ZmQi8zQUE9PQo=",
-      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.2.0-darwin-x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSDQ2WjZXMUhQS0VTc1NObGxnNjZlODliVUpYSVVZeE1hQ0Zla1htZWZWRDQvaTZ4YXpQL3p6cEk3VUhiU0t0MFp4T2U5OEk0akJVVTFldFRlWFFPUFpaekx6NUxxQUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI4NjY5CWZpbGU6SG9zaGlubyBLYW5vbi5hcHAudGFyLmd6CXZlcnNpb246MC40LjAKVGhJS1BSMTljMU1PMXV5MjdTcnpHelpIUEttUDlxTU1rMk90YVpsZ3Q3TEx0L2l3NWo4U0k4Sy83TG5wTlo3d29EQXBZdmtYWlNGcHlRdlhBTGtwQkE9PQo=",
+      "url": "https://cdn.jsdelivr.net/gh/MoonSeaFishCat/kanon-updates@main/packages/kanon-0.4.0-darwin-aarch64.app.tar.gz"
     }
   }
 }
